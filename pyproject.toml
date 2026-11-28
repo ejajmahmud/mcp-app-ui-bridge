@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-app-ui-bridge"
+version = "0.1.0"
+description = "Compiles ui:// MCP App resource manifests, strict CSP sandbox headers, and bidirectional postMessage JSON-RPC bridge validators"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-app-ui-bridge = "mcp_app_ui_bridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_app_ui_bridge*"]
